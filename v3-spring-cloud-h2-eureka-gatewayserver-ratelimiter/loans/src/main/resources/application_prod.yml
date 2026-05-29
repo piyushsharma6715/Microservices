@@ -1,0 +1,19 @@
+#spring:
+#  config:
+#    activate:
+#      on-profile: "prod"
+#
+#build:
+#  version: "1.0"
+#
+#
+#loans:
+#  message: "Welcome to the Demo Bank - PROD env"
+#  contactDetails:
+#    name: "Benedict Cumberbatch"
+#    email: "drstrange@iris.com"
+#  onCallSupport:
+#    - (345) 348-4538
+#    - (393) 349-3434
+
+## Fetching config from github  repo
