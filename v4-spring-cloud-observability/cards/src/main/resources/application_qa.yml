@@ -1,0 +1,20 @@
+#spring:
+#  config:
+#    activate:
+#      on-profile: "qa"
+#
+#
+#build:
+#  version: "2.0"
+#
+#
+#cards:
+#  message: "Welcome to the Demo Bank - QA Environment"
+#  contactDetails:
+#    name: "Triple H"
+#    email: "sledgehammer@iris.com"
+#  onCallSupport:
+#    - (438) 349-5464
+#    - (340) 349-3453
+
+## Fetching from github

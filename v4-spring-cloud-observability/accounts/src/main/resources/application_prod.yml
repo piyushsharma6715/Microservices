@@ -1,0 +1,19 @@
+#spring:
+#  config:
+#    activate:
+#      on-profile: "prod"
+#
+#build:
+#  version: "1.0"
+#
+#
+#accounts:
+#  message: "Welcome to my Demo Bank - Prod Environment"
+#  contactDetails:
+#    name: "Virat Kohli"
+#    email: "virat.sh18@irissoftware.com"
+#  onCallSupport:
+#    - (344) 383-2393
+#    - (432) 938-4383
+
+# # Fetching from the central repository(Github)

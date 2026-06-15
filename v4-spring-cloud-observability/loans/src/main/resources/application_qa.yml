@@ -1,0 +1,19 @@
+#spring:
+#  config:
+#    activate:
+#      on-profile: "qa"
+#
+#build:
+#  version: "2.0"
+#
+#
+#loans:
+#  message: "Welcome to the Demo Bank - QA env"
+#  contactDetails:
+#    name: "Groot"
+#    email: "groot@iris.com"
+#  onCallSupport:
+#    - (345) 348-3453
+#    - (393) 349-3445
+
+# # Fetching config info from github

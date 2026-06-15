@@ -1,0 +1,20 @@
+#spring:
+#  config:
+#    activate:
+#      on-profile: "qa"
+#
+#build:
+#  version: "2.0"
+#
+#accounts:
+#  message: "Welcome to my Demo Bank - QA Environment"
+#  contactDetails:
+#    name: "Rishabh Sharma"
+#    email: "rish.sharma@irissoftware.com"
+#  onCallSupport:
+#    - (323) 383-8349
+#    - (322) 938-2343
+
+
+
+# # Fetching from the central repository(Github)

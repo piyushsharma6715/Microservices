@@ -1,0 +1,20 @@
+#spring:
+#  config:
+#    activate:
+#      on-profile: "prod"
+#
+#
+#build:
+#  version: "1.0"
+#
+#
+#cards:
+#  message: "Welcome to the Demo Bank - Prod Environment"
+#  contactDetails:
+#    name: "John Cena"
+#    email: "youcantseeme@iris.com"
+#  onCallSupport:
+#    - (438) 349-5748
+#    - (340) 349-4345
+#
+## Fetching from github
